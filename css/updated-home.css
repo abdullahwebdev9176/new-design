@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+figure,
+dl,
+dd,
+ul,
+ol,
+menu,
+fieldset,
+legend,
+pre {
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+
+/* media queries */
+@media (max-width: 1200px) {
+    .desktopHeader {
+        padding: 8px 15px;
+    }
+}
+
+@media (max-width: 991px) {
+    .desktopHeader {
+        display: none;
+    }
+
+    .mobileHeader {
+        display: flex;
+    }
+
+    .studentTestimonialCarousel .owl-stage-outer {
+        overflow: hidden;
+    }
+
+    .testimonialImageWrap{
+        top: 10px;
+        margin: 20px 0 30px 0;
+    }
+
+    .footerbottomContainer{
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .coursesSearchBar{
+        min-width: unset;
+    }
+
+    
+
+}
+
+@media (max-width: 767px) {
+    .footerHeading{
+        text-align: center;
+    }
+
+    .footerLinkList li{
+        text-align: center;
+    }
+
+    .footerCompanyInfo{
+        justify-content: center;
+    }
+
+    .copyrightText{
+        text-align: center;
+    }
+
+}
+
+@media (max-width: 576px) {
+    .professionalDevCard{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding: 24px 10px 24px 10px;
+    }
+
+    .professionalCardContent{
+        text-align: center;
+    }
+
+    .bannerContentSection{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .bannerContentWrap{
+        text-align: center;
+    }
+
+    .homeBannerSection{
+        padding: 40px 15px;
+    }
+
+    .empowerTextWrapper{
+        text-align: center;
+    }
+
+
+}
